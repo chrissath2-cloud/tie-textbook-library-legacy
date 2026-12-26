@@ -1,0 +1,15 @@
+
+/* The colours of this library: a brown book cover and cream paper. The layout above is the same in every library. */
+:root {
+  --ink: #2a1d12;
+  --soft: #66513d;
+  --pen: #6b3e1d;
+  --pen-dark: #4d2b12;
+  --rule: #e6d8c3;
+  --desk: #f7f1e6;
+}
+.curriculum { margin: 0; background: #f3d9a4; color: #3a2410; border-bottom: 2px solid var(--pen); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.1rem; padding: .45rem 1.25rem; line-height: 1.4; }
+.curriculum b { text-transform: uppercase; letter-spacing: .05em; }
+.wide th, .wide td { border-color: #d3bd9f; }
+.added { color: #4a3827; }
+@media print { .curriculum { border: 1px solid #000; background: none; } }

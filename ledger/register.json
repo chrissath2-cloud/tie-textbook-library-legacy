@@ -1,0 +1,189 @@
+{
+ "schema": "ai-textbook-library/register/1",
+ "note": "The master register of the textbooks of this collection. Only a textbook with the status “approved” may enter the library. What is in the library is counted from the books, so it is not written here. The subjects and standards come from the Mtaala wa Elimu ya Msingi, Darasa la I–VII, 2019, table 5. The rules are in docs/ONBOARDING-PROTOCOL.md, “The register”.",
+ "batches": [
+  {
+   "subject": "legacy-science-technology",
+   "medium": "em",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": null
+  },
+  {
+   "subject": "legacy-mathematics",
+   "medium": "em",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": null
+  },
+  {
+   "subject": "legacy-social-studies",
+   "medium": "em",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": null
+  },
+  {
+   "subject": "legacy-civic-moral-education",
+   "medium": "em",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": null
+  },
+  {
+   "subject": "legacy-vocational-skills",
+   "medium": "em",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": null
+  },
+  {
+   "subject": "legacy-english",
+   "medium": "both",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": "It is not verified yet whether both mediums used the same textbook."
+  },
+  {
+   "subject": "legacy-kiswahili",
+   "medium": "both",
+   "standards": [
+    "std-07",
+    "std-06",
+    "std-05",
+    "std-04",
+    "std-03"
+   ],
+   "list_checked": null,
+   "final": null,
+   "note": "It is not verified yet whether both mediums used the same textbook."
+  }
+ ],
+ "textbooks": {
+  "legacy-science-technology-std-07-em-pb-2021": {
+   "title": "Science and Technology Pupil’s Book Standard Seven",
+   "isbn": "978-9987-09-318-2",
+   "edition": "Second Edition 2021",
+   "publication": "Published 2020, Second Edition 2021",
+   "syllabus_named": 2020,
+   "status": "candidate",
+   "evidence": [
+    {
+     "by": "Claude",
+     "date": "2026-12-26",
+     "kind": "text",
+     "source": "https://fliphtml5.com/rwbnv/anbf/Science_and_Technology_Standard_Seven/"
+    }
+   ],
+   "note": "An earlier edition of 2020 exists with the ISBN 978-9987-09-197-3."
+  },
+  "legacy-science-technology-std-06-em-pb-2021": {
+   "title": "Science and Technology Pupil’s Book Standard Six",
+   "isbn": "978-9987-09-320-5",
+   "edition": "Second Edition 2021",
+   "publication": "Published 2020, Second Edition 2021",
+   "syllabus_named": null,
+   "status": "candidate",
+   "evidence": [
+    {
+     "by": "Claude",
+     "date": "2026-12-26",
+     "kind": "text",
+     "source": "https://fliphtml5.com/rwbnv/rmhw/science_and_technology_standard_six/"
+    }
+   ],
+   "note": "The syllabus line of this edition was not seen yet."
+  },
+  "legacy-science-technology-std-05-em-pb-2019": {
+   "title": "Science and Technology Pupil’s Book Standard Five",
+   "isbn": "978-9987-09-112-6",
+   "edition": null,
+   "publication": "Published 2019, Reprinted 2021",
+   "syllabus_named": 2016,
+   "status": "candidate",
+   "evidence": [
+    {
+     "by": "Claude",
+     "date": "2026-12-26",
+     "kind": "text",
+     "source": "https://fliphtml5.com/rwbnv/qwbn/Science_and_Technology_Standard_Five/"
+    }
+   ],
+   "note": null
+  },
+  "legacy-science-technology-std-04-em-pb-2019": {
+   "title": "Science and Technology Pupil’s Book Standard Four",
+   "isbn": "978-9987-09-110-2",
+   "edition": null,
+   "publication": "Published 2019, Reprinted 2021",
+   "syllabus_named": 2016,
+   "status": "candidate",
+   "evidence": [
+    {
+     "by": "Claude",
+     "date": "2026-12-26",
+     "kind": "text",
+     "source": "https://fliphtml5.com/rwbnv/mkrs/Science_and_Technology._Standard_Four/"
+    }
+   ],
+   "note": "Another online copy of June 2023 was not examined yet. It may be a later printing."
+  },
+  "legacy-science-technology-std-03-em-pb-2019": {
+   "title": "Science and Technology Pupil’s Book Standard Three",
+   "isbn": "978-9987-09-018-1",
+   "edition": null,
+   "publication": "Published 2019, Reprinted 2021",
+   "syllabus_named": null,
+   "status": "candidate",
+   "evidence": [
+    {
+     "by": "Claude",
+     "date": "2026-12-26",
+     "kind": "text",
+     "source": "https://fliphtml5.com/rwbnv/ulap/Science_and_Technology_Standard_Three/"
+    }
+   ],
+   "note": "The book names no syllabus."
+  }
+ }
+}

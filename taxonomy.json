@@ -1,0 +1,34 @@
+{
+  "not_a_subject": ["Education, Science and Technology", "Education, Science & Technology", "Elimu, Sayansi na Teknolojia"],
+  "subjects": {
+    "legacy-science-technology": {"en": "Science and Technology", "sw": "Sayansi na Teknolojia"},
+    "legacy-mathematics": {"en": "Mathematics", "sw": "Hisabati"},
+    "legacy-social-studies": {"en": "Social Studies", "sw": "Maarifa ya Jamii"},
+    "legacy-civic-moral-education": {"en": "Civic and Moral Education", "sw": "Uraia na Maadili"},
+    "legacy-vocational-skills": {"en": "Vocational Skills", "sw": "Stadi za Kazi"},
+    "legacy-english": {"en": "English", "sw": "Kiingereza"},
+    "legacy-kiswahili": {"en": "Kiswahili", "sw": "Kiswahili"}
+  },
+  "levels": {
+    "std": {"en": "Standard", "sw": "Darasa"}
+  },
+  "mediums": {
+    "em": {"en": "English medium", "sw": "Mchepuo wa Kiingereza", "language": "en"},
+    "km": {"en": "Kiswahili medium", "sw": "Mchepuo wa Kiswahili", "language": "sw"},
+    "both": {"en": "All schools", "sw": "Michepuo yote", "language": ""}
+  },
+  "resource_types": {
+    "pb": {"en": "Pupil’s book", "sw": "Kitabu cha mwanafunzi"}
+  },
+  "numbers": {
+    "en": ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven"],
+    "sw": ["", "la Kwanza", "la Pili", "la Tatu", "la Nne", "la Tano", "la Sita", "la Saba"]
+  },
+  "languages": {
+    "en": {"en": "English"},
+    "sw": {"en": "Kiswahili"},
+    "fr": {"en": "French"},
+    "ar": {"en": "Arabic", "direction": "rtl"},
+    "zh": {"en": "Chinese"}
+  }
+}

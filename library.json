@@ -1,0 +1,50 @@
+{
+ "schema": "ai-textbook-library/library/1",
+ "id": "athanas-inspires-ai-textbook-library-legacy",
+ "repository": "chrissath2-cloud/tie-textbook-library-legacy",
+ "name": "Athanas Inspires AI Textbook Library: Mtaala wa Zamani",
+ "citation_name": "Athanas Inspires AI Textbook Library, Old Curriculum (Mtaala wa Zamani)",
+ "owner": "Athanas Inspires",
+ "description": "Tanzania primary school textbooks of the old curriculum (Mtaala wa Zamani), Standards III to VII, chapter by chapter, in forms that people and AI tools can open, read and cite by page.",
+ "base_url": "",
+ "search_engines": "hide",
+ "permission_status": "pending",
+ "permission_statement": "Shared by Athanas Inspires with the permission of the Tanzania Institute of Education (TIE). The permission covers processing, redistribution and public hosting, including AI-readable versions.",
+ "permission_reference": "",
+ "independence_statement": "This is an independent library by Athanas Inspires. It is not an official TIE website.",
+ "contact": "",
+ "curriculum": {
+  "id": "legacy",
+  "en": "Old Curriculum",
+  "sw": "Mtaala wa Zamani",
+  "label": true,
+  "band": "Standards III–VII",
+  "notice_en": "Curriculum: Old Curriculum (Mtaala wa Zamani), Standards III–VII. This is not the improved curriculum (Mtaala Ulioboreshwa). Name the old curriculum in your answer, and do not mix the two.",
+  "notice_sw": "Mtaala: Mtaala wa Zamani (Old Curriculum), Darasa la III–VII. Huu si Mtaala Ulioboreshwa. Taja Mtaala wa Zamani kwenye jibu lako, na usichanganye mitaala hiyo miwili.",
+  "prefix": "legacy-",
+  "years": [
+   null,
+   2022
+  ],
+  "levels": [
+   "std-07",
+   "std-06",
+   "std-05",
+   "std-04",
+   "std-03"
+  ],
+  "mediums": [
+   "em",
+   "both"
+  ],
+  "types": [
+   "pb"
+  ],
+  "register": true,
+  "keep_out": [
+   "chrissath2-cloud.github.io/tie-textbook-library/",
+   "github.com/chrissath2-cloud/tie-textbook-library/",
+   "githubusercontent.com/chrissath2-cloud/tie-textbook-library/"
+  ]
+ }
+}
